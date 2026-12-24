@@ -7,7 +7,7 @@
 <h3 align="center">Software Engineer, passionate about Data, Business Intelligence, and Microsoft Power Platform Development.</h3>
 
 <p align="center">
-  <a href="https://moatazelmesmary.vercel.app/"><img src="assets/portfolio.svg" height="66" alt="Portfolio website"></a>
+  <a href="https://moatazelmesmary.vercel.app/"><img src="assets/portfolio.svg" height="62" alt="Portfolio website"></a>
 </p>
 
 <p align="center">
@@ -38,7 +38,6 @@ CS Graduate | Major in Medical Informatics. I am deeply interested in AI, Busine
 <a href="https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2FMoatazElmesmary&screen_name=MoatazElmesmary" target="_blank">
     <img src="https://img.shields.io/twitter/follow/MoatazElmesmary?color=1DA1F2&logo=twitter&style=for-the-badge" alt="Follow on Twitter">
   </a>
-<a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' height='28'></a>
 
 <br clear="both">
 
