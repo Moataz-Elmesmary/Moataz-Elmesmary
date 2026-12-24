@@ -1,0 +1,38 @@
+name: Update profile numbers
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/stats/**"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-numbers
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the trophies and the graph
+        run: python3 .github/stats/update.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STATS_LOGIN: ${{ github.repository_owner }}
+      - name: Save if anything changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile numbers"
+          git pull --rebase
+          git push
