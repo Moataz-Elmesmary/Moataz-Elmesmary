@@ -7,7 +7,10 @@
 <h3 align="center">Software Engineer, passionate about Data, Business Intelligence, and Microsoft Power Platform Development.</h3>
 
 <p align="center">
-  <a href="https://moatazelmesmary.vercel.app/"><img src="assets/portfolio.svg" width="9%" alt="Portfolio"></a>
+  <a href="https://moatazelmesmary.vercel.app/"><img src="assets/portfolio.svg" height="66" alt="Portfolio website"></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/MoatazElmesmary/"><img src="assets/linkedin.svg" width="9%" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/MoatazElmesmary"><img src="assets/facebook.svg" width="9%" alt="Facebook"></a>
   <a href="https://twitter.com/MoatazElmesmary"><img src="assets/twitter.svg" width="9%" alt="Twitter"></a>
@@ -35,6 +38,7 @@ CS Graduate | Major in Medical Informatics. I am deeply interested in AI, Busine
 <a href="https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2FMoatazElmesmary&screen_name=MoatazElmesmary" target="_blank">
     <img src="https://img.shields.io/twitter/follow/MoatazElmesmary?color=1DA1F2&logo=twitter&style=for-the-badge" alt="Follow on Twitter">
   </a>
+<a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' height='28'></a>
 
 <br clear="both">
 
@@ -59,7 +63,9 @@ CS Graduate | Major in Medical Informatics. I am deeply interested in AI, Busine
   <img src="assets/activity.svg" width="100%" alt="Contributions per week over the last 12 months">
 </picture>
 
-<hr>
+&nbsp;
 
-<img align='center' height="70" alt="Thanks" width="100%" src="Moataz.svg">
-<a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a>
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/thanks-mobile.svg">
+  <img src="assets/thanks.svg" width="100%" alt="Thanks for visiting my profile. See you next time!">
+</picture>
